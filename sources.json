@@ -1,0 +1,8 @@
+{
+  "SQL_Injection_Prevention_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+  "Query_Parameterization_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html",
+  "Input_Validation_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+  "Cross_Site_Scripting_Prevention_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+  "Authentication_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+  "Authorization_Cheat_Sheet.md": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+}

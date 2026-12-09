@@ -1,0 +1,5 @@
+-r requirements.txt
+ragas>=0.2.6
+datasets>=2.20
+langchain-ollama>=0.2
+matplotlib>=3.8

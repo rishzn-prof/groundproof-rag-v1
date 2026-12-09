@@ -1,0 +1,21 @@
+{
+  "total_chunks": 3537,
+  "unique_chunk_ids": 3537,
+  "framework_counts": {
+    "owasp-cheatsheets": 3537
+  },
+  "error_count": 0,
+  "warning_count": 4,
+  "rejected_count": 1,
+  "rejected_chunks": [
+    "be8ce574df89f572f766: separator-only content"
+  ],
+  "errors": [],
+  "short_chunk_warnings": [
+    "8f9547195ed9b6efeebf: short chunk (14 chars): \"Don't do this.\"",
+    "6911331778c0b746cf67: short chunk (22 chars): '- Very easy for users.'",
+    "7cdfc9ca5b2c312ee6b2: short chunk (35 chars): \"```js\\n<svg/onload=alert('XSS')>\\n```\"",
+    "e9fe0559ead4b6fe57ce: short chunk (39 chars): '```html\\n<BR SIZE=\"&{alert(\\'XSS\\')}\">\\n```'"
+  ],
+  "passed": true
+}

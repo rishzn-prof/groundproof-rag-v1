@@ -1,0 +1,13 @@
+GroundProof OWASP-only release bundle
+
+1. Extract this folder to a writable Windows directory.
+2. Start Docker Desktop and ensure Ollama is installed.
+3. Double-click RUN_GROUNDPROOF.bat in this extracted project folder.
+4. Open http://127.0.0.1:3000.
+
+The archive intentionally excludes .venv, frontend/node_modules, local .env files,
+build caches and the old backup tree. The Windows launcher recreates/installs dependencies.
+
+See README.md for manual installation, evaluation commands, licensing and limitations.
+Evaluation artifacts are under evaluation/. Live retrieval/generation metrics remain
+unmeasured until python scripts/evaluate.py runs with Qdrant and Ollama available.

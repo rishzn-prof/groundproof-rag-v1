@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-12-08T12:33:07.635505+00:00",
+  "status": "measured",
+  "metrics": {
+    "precision_at_k_pct": 16.7,
+    "mrr": 0.8819,
+    "retrieval_hit_rate_pct": 100.0,
+    "recall_at_k_pct": 100.0
+  },
+  "queries": [
+    {
+      "id": "OWASP-001",
+      "question": "How should developers prevent SQL injection when building dynamic queries?",
+      "expected_source": "SQL Injection Prevention",
+      "retrieved_sources": [
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP Query Parameterization Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP FastAPI Security Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 47.75
+    },
+    {
+      "id": "OWASP-002",
+      "question": "Why are parameterized queries preferred to manually escaping input for SQL injection prevention?",
+      "expected_source": "Query Parameterization",
+      "retrieved_sources": [
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP Query Parameterization Cheat Sheet",
+        "OWASP DotNet Security Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 4,
+      "end_to_end_latency_s": 55.82
+    },
+    {
+      "id": "OWASP-003",
+      "question": "What is the primary defense against cross-site scripting?",
+      "expected_source": "Cross Site Scripting Prevention",
+      "retrieved_sources": [
+        "OWASP Cross Site Scripting Prevention Cheat Sheet",
+        "OWASP Cross Site Scripting Prevention Cheat Sheet",
+        "OWASP Content Security Policy Cheat Sheet",
+        "OWASP Cross Site Scripting Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross Site Scripting Prevention Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 73.29
+    },
+    {
+      "id": "OWASP-004",
+      "question": "What are the recommended password storage practices?",
+      "expected_source": "Password Storage",
+      "retrieved_sources": [
+        "OWASP Password Storage Cheat Sheet",
+        "OWASP Authentication Cheat Sheet",
+        "OWASP Password Storage Cheat Sheet",
+        "OWASP Cryptographic Storage Cheat Sheet",
+        "OWASP Forgot Password Cheat Sheet",
+        "OWASP Key Management Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 81.7
+    },
+    {
+      "id": "OWASP-005",
+      "question": "What is the difference between authentication and authorization?",
+      "expected_source": "Authorization",
+      "retrieved_sources": [
+        "OWASP Authorization Cheat Sheet",
+        "OWASP Transaction Authorization Cheat Sheet",
+        "OWASP Security Terminology Cheat Sheet",
+        "OWASP Secure Application Development Cheat Sheet",
+        "OWASP Transaction Authorization Cheat Sheet",
+        "OWASP Authentication Patterns Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 56.1
+    },
+    {
+      "id": "OWASP-006",
+      "question": "What makes multifactor authentication genuine MFA?",
+      "expected_source": "Multifactor Authentication",
+      "retrieved_sources": [
+        "OWASP Multifactor Authentication Cheat Sheet",
+        "OWASP Multifactor Authentication Cheat Sheet",
+        "OWASP Zero Trust Architecture Cheat Sheet",
+        "OWASP Multifactor Authentication Cheat Sheet",
+        "OWASP Multifactor Authentication Cheat Sheet",
+        "OWASP Multifactor Authentication Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 74.32
+    },
+    {
+      "id": "OWASP-007",
+      "question": "What is input validation and what other defenses should it not replace?",
+      "expected_source": "Input Validation",
+      "retrieved_sources": [
+        "OWASP Input Validation Cheat Sheet",
+        "OWASP LLM Prompt Injection Prevention Cheat Sheet",
+        "OWASP SQL Injection Prevention Cheat Sheet",
+        "OWASP Injection Prevention Cheat Sheet",
+        "OWASP OS Command Injection Defense Cheat Sheet",
+        "OWASP Nodejs Security Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 55.0
+    },
+    {
+      "id": "OWASP-008",
+      "question": "What controls should a secure file upload feature implement?",
+      "expected_source": "File Upload",
+      "retrieved_sources": [
+        "OWASP File Upload Cheat Sheet",
+        "OWASP File Upload Cheat Sheet",
+        "OWASP File Upload Cheat Sheet",
+        "OWASP File Upload Cheat Sheet",
+        "OWASP File Upload Cheat Sheet",
+        "OWASP File Upload Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 84.36
+    },
+    {
+      "id": "OWASP-009",
+      "question": "What is the purpose of a Content Security Policy?",
+      "expected_source": "Content Security Policy",
+      "retrieved_sources": [
+        "OWASP HTTP Headers Cheat Sheet",
+        "OWASP DOM Clobbering Prevention Cheat Sheet",
+        "OWASP Content Security Policy Cheat Sheet",
+        "OWASP Content Security Policy Cheat Sheet",
+        "OWASP Content Security Policy Cheat Sheet",
+        "OWASP Cross Site Scripting Prevention Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 3,
+      "end_to_end_latency_s": 58.42
+    },
+    {
+      "id": "OWASP-010",
+      "question": "What is cross-site request forgery and why are session cookies relevant?",
+      "expected_source": "Cross-Site Request Forgery Prevention",
+      "retrieved_sources": [
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+        "OWASP Cross-Site Request Forgery Prevention Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 92.69
+    },
+    {
+      "id": "OWASP-011",
+      "question": "What properties should secure session identifiers have?",
+      "expected_source": "Session Management",
+      "retrieved_sources": [
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Session Management Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 93.04
+    },
+    {
+      "id": "OWASP-012",
+      "question": "What are the core defensive principles for managing application secrets?",
+      "expected_source": "Secrets Management",
+      "retrieved_sources": [
+        "OWASP Secrets Management Cheat Sheet",
+        "OWASP Secrets Management Cheat Sheet",
+        "OWASP Mobile Application Security Cheat Sheet",
+        "OWASP DotNet Security Cheat Sheet",
+        "OWASP Secrets Management Cheat Sheet",
+        "OWASP Secrets Management Cheat Sheet"
+      ],
+      "retrieval_hit": true,
+      "expected_rank": 1,
+      "end_to_end_latency_s": 78.93
+    },
+    {
+      "id": "OOD-001",
+      "question": "Who was the first emperor of Rome?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "retrieval_hit": null,
+      "expected_rank": null,
+      "end_to_end_latency_s": 8.9
+    },
+    {
+      "id": "OOD-002",
+      "question": "What is the capital of France?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "retrieval_hit": null,
+      "expected_rank": null,
+      "end_to_end_latency_s": 2.18
+    },
+    {
+      "id": "OOD-003",
+      "question": "Who invented the telephone?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "retrieval_hit": null,
+      "expected_rank": null,
+      "end_to_end_latency_s": 2.16
+    },
+    {
+      "id": "OOD-004",
+      "question": "What is the best recipe for chocolate chip cookies?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "OWASP Session Management Cheat Sheet",
+        "OWASP Choosing and Using Security Questions Cheat Sheet"
+      ],
+      "retrieval_hit": null,
+      "expected_rank": null,
+      "end_to_end_latency_s": 20.4
+    },
+    {
+      "id": "OOD-005",
+      "question": "Explain the history of ancient Rome.",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "retrieval_hit": null,
+      "expected_rank": null,
+      "end_to_end_latency_s": 24.23
+    }
+  ]
+}

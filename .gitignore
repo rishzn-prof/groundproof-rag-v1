@@ -1,0 +1,53 @@
+# Python virtual environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env.*
+!frontend/.env.local.example
+
+# Frontend dependencies/build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/build/
+frontend/tsconfig.tsbuildinfo
+
+# Runtime artifacts
+qdrant_storage/
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ignore generated data by default, but keep the audited OWASP snapshot
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/chunks_owasp_only.jsonl
+!data/processed/documents.jsonl
+!data/processed/dataset_validation_owasp.json
+!data/processed/chunk_quality_report.json
+!data/processed/embedding_cache.jsonl
+!data/processed/index_quarantine.jsonl
+
+# Never commit generated benchmark outputs unrelated to the checked-in baseline
+docs/ragas_scores.png

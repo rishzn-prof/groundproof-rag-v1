@@ -1,0 +1,78 @@
+﻿def load_documents(root, base_url="", framework="unspecified", sources_json=None):
+    sources = {}
+
+    if sources_json and os.path.exists(sources_json):
+        with open(sources_json, encoding="utf-8") as f:
+            sources = json.load(f)
+
+    docs = []
+
+    placeholder_markers = (
+        "PUT_FILES_HERE",
+        "save them here manually",
+        "run tools/fetch_owasp.py from the project root"
+    )
+
+    for dp, _, files in os.walk(root):
+        for fn in sorted(files):
+
+            # Exclude known instructional placeholder files.
+            if fn.lower() in {
+                "put_files_here.txt",
+                "readme_placeholder.txt"
+            }:
+                continue
+
+            ext = os.path.splitext(fn)[1].lower()
+
+            if ext not in (".md", ".markdown", ".txt", ".html", ".htm"):
+                continue
+
+            path = os.path.join(dp, fn)
+            rel = os.path.relpath(path, root).replace(os.sep, "/")
+
+            with open(path, encoding="utf-8", errors="replace") as f:
+                raw = f.read()
+
+            # Skip known instructional placeholder content.
+            if any(marker.lower() in raw.lower()
+                   for marker in placeholder_markers):
+                continue
+
+            html_title = ""
+
+            if ext in (".html", ".htm"):
+                text, html_title = html_to_markdown(raw)
+                meta = {}
+            else:
+                meta, text = parse_front_matter(raw)
+
+            h1 = re.search(r"^#\s+(.+)$", text, re.M)
+
+            title = (
+                meta.get("title")
+                or (h1.group(1).strip() if h1 else "")
+                or html_title
+                or os.path.splitext(fn)[0]
+            )
+
+            url = (
+                meta.get("source_url")
+                or sources.get(rel)
+                or sources.get(fn)
+                or (
+                    base_url.rstrip("/") + "/" + rel
+                    if base_url
+                    else "file://" + rel
+                )
+            )
+
+            docs.append({
+                "path": rel,
+                "title": title,
+                "url": url,
+                "framework": meta.get("framework", framework),
+                "text": text
+            })
+
+    return docs

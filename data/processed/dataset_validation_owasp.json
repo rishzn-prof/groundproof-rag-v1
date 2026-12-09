@@ -1,0 +1,30 @@
+{
+  "file": "data\\processed\\chunks_owasp_only.jsonl",
+  "total_chunks": 3537,
+  "valid_unique_chunk_ids": 3537,
+  "missing_or_invalid_records": 0,
+  "duplicate_chunk_ids": 0,
+  "unique_source_documents": 139,
+  "indexable_chunks": 3536,
+  "quarantined_chunks": 1,
+  "quarantine_examples": [
+    {
+      "chunk_id": "be8ce574df89f572f766",
+      "reason": "separator_only"
+    }
+  ],
+  "by_framework": {
+    "owasp-cheatsheets": 3537
+  },
+  "by_doc_type": {
+    "owasp_cheatsheet": 3537
+  },
+  "chunk_id_lengths": {
+    "20": 3537
+  },
+  "errors": [],
+  "duplicate_examples": [],
+  "passed": true,
+  "unexpected_frameworks": [],
+  "expected_framework": "owasp-cheatsheets"
+}
