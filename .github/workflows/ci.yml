@@ -1,21 +1,55 @@
 name: CI
-on: [push, pull_request]
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
 jobs:
   backend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: pytest -q
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install backend and test dependencies
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Validate OWASP dataset
+        run: >
+          python scripts/validate_dataset.py
+          --input data/processed/chunks_owasp_only.jsonl
+          --output /tmp/dataset_validation_owasp.json
+          --expect-framework owasp-cheatsheets
+
+      - name: Run backend tests
+        run: python -m pytest -q
+
   frontend:
     runs-on: ubuntu-latest
-    defaults: { run: { working-directory: frontend } }
+    defaults:
+      run:
+        working-directory: frontend
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: npm install
-      - run: npm run lint
-      - run: npm run build
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: Type-check frontend
+        run: npm run lint
+
+      - name: Build frontend
+        run: npm run build

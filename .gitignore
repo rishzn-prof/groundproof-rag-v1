@@ -1,13 +1,17 @@
-# Python virtual environments and caches
+# Python environments and generated files
 .venv/
 .venv-*/
+venv/
 __pycache__/
+**/__pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
-# Secrets and local environment files
+# Secrets and local environment configuration
 .env
 .env.*
 !.env.example
@@ -15,39 +19,46 @@ frontend/.env.local
 frontend/.env.*
 !frontend/.env.local.example
 
-# Frontend dependencies/build output
+# Frontend dependencies and build output
+node_modules/
 frontend/node_modules/
+.next/
 frontend/.next/
 frontend/out/
 frontend/dist/
 frontend/build/
 frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+frontend/next-env.d.ts
 
-# Runtime artifacts
+# Runtime data and logs
 qdrant_storage/
 *.log
 *.tmp
 *.bak
 *.backup
 
-# Editor / OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# Generated embedding cache (rebuildable; do not commit)
+data/processed/embedding_cache.jsonl
 
-# Ignore generated data by default, but keep the audited OWASP snapshot
+# Raw/processed generated data defaults
 data/raw/*
 !data/raw/.gitkeep
 
+# Keep the audited corpus and validation/provenance artifacts
 data/processed/*
 !data/processed/.gitkeep
 !data/processed/chunks_owasp_only.jsonl
 !data/processed/documents.jsonl
 !data/processed/dataset_validation_owasp.json
 !data/processed/chunk_quality_report.json
-!data/processed/embedding_cache.jsonl
 !data/processed/index_quarantine.jsonl
 
-# Never commit generated benchmark outputs unrelated to the checked-in baseline
+# Editor / operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional generated evaluation visualization
 docs/ragas_scores.png
