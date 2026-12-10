@@ -18,8 +18,7 @@ Cheat Sheet Series**.
 > The included dataset contains **3,537 chunk records from 139 OWASP
 > source documents**; **3,536 chunks are eligible for indexing**, while
 > one separator-only record is retained for auditability and excluded
-> from the index. This release does not use a 7,398-chunk OWASP+CWE
-> runtime corpus.
+> from the index.
 
 ## What GroundProof does
 
